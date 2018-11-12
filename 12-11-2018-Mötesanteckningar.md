@@ -35,3 +35,7 @@ Kolla docker<br>
 
 Arbetsmetoder<br>
 Feature-branching
+
+Ta upp till möte på fredag:
+Ska vi lägga tid på dokumentation
+Ska vi lägga tid på testning
