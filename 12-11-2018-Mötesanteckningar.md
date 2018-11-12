@@ -16,10 +16,10 @@ Daily Scrum-möten kl 14
 
 
 <br>
-1. How good are You at designing a user interface?
-Richard
-2. How good are You at designing and managing a database?
-3. How good are You at programming a web backend?
-4. How good are You at programming a web frontend?
-Richard
-5. How good are You at managing a web server?
+1. How good are You at designing a user interface?<br>
+Richard<br>
+2. How good are You at designing and managing a database?<br>
+3. How good are You at programming a web backend?<br>
+4. How good are You at programming a web frontend?<br>
+Richard<br>
+5. How good are You at managing a web server?<br>
