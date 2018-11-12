@@ -15,12 +15,12 @@ Daily Scrum-möten kl 14
 
 <br>
 1. How good are You at designing a user interface?<br>
-**Richard, Jesper**<br>
+Richard, Jesper<br>
 2. How good are You at designing and managing a database?<br>
-**Molly, Andreas**<br>
+Molly, Andreas<br>
 3. How good are You at programming a web backend?<br>
-**Fredrik, Daniel**<br>
+Fredrik, Daniel<br>
 4. How good are You at programming a web frontend?<br>
-**Richard, Alex**<br>
+Richard, Alex<br>
 5. How good are You at managing a web server?<br>
-**Gaston, Fredrik**<br>
+Gaston, Fredrik<br>
