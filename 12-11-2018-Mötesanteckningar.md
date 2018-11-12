@@ -24,3 +24,8 @@ Fredrik, Daniel<br>
 Richard, Alex<br>
 5. How good are You at managing a web server?<br>
 Gaston, Fredrik<br>
+
+<br>
+Tekniker<br>
+Java springboot + React<br>
+https://www.jhipster.tech/
