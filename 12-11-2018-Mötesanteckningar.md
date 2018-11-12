@@ -1,6 +1,7 @@
 Dagordning
 
 * Välj en SCRUM-master
+
 * Diskutera roller
 * Tekniker
 * Arkitektur
