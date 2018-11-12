@@ -29,3 +29,9 @@ Gaston, Fredrik<br>
 Tekniker<br>
 Java springboot + React<br>
 https://www.jhipster.tech/
+
+Arkitektur<br>
+Kolla docker<br>
+
+Arbetsmetoder<br>
+Feature-branching
