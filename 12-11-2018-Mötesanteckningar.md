@@ -10,7 +10,7 @@ Eventuellt Jesper Pedersen som tar den rollen
 * Arbetsmetoder
 
 Vi kom fram till att Fredag kl.13 kör vi sprint-möten. <br>
-Daily Scrum-möten kl 14
+Daily Scrum-möten kl 15:45
 <br>
 
 <br>
