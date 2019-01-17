@@ -1,0 +1,1 @@
+Presentationen finns [här](https://docs.google.com/presentation/d/1AClyxICX-xjTcunW7r7QVSawVyGjqg4_gng2ZKlSjSU/edit?usp=sharing).
