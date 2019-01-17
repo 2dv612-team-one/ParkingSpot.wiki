@@ -1,1 +1,2 @@
-https://drive.google.com/file/d/1sMN86ftY4pFiUpM7186RRLOasTzuHQTv/view?usp=sharing
+<img src="mockflow_parkingspot_mobile.png" alt="Mooc ParkingZpot">
+<img src="mockflow_parkingspot.png" alt="Mooc ParkingZpot">
