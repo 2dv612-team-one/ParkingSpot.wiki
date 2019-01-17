@@ -1,10 +1,15 @@
 [num] - slide
+
 Talmanus.
-# [1] Presentationen börjar
+
+Presentationen finns [här](https://docs.google.com/presentation/d/1AClyxICX-xjTcunW7r7QVSawVyGjqg4_gng2ZKlSjSU/edit?usp=sharing).
+
+
+## [1] Presentationen börjar
 Välkomna. I denna presentation ska vi i team 1 gå igenom vår utvecklade tjänst vid namnet ParkingZpot som vi har arbetat med under projektets gång.
 ## [2] Bakgrund
 Vi är team 1, vi består av 7 medlemmar varav alla studerar på distans och har olika bakgrund inom IT. En del har tidigare erfarenhet av att jobba i team med SCRUM liknande metoder medan andra inte har det. Inom teamet har vi uppfyllt olika roller beroende på det man som individ känner sig bekväm med. Vi har inte haft satta roller som t.ex. “back-end developer” utan man har fått ta tasks som man känner sig bekväm med på Redmine. Större delar av projektet som autentisering, messaging och location tracking löstes dock av mer erfarna back-end utvecklare för att säkerhetsställa en robust implementation.
-[3]
+
 Projektet grundar sig i att lösa en efterfrågan av ett intuitiv och användarvänligt gränssnitt där både bilägare och parkeringsägare kan parkera, respektive erbjuda parkeringsplatser. En uthyrare kan vara en person eller ett företag. En person som har en uppfart utanför sitt hus ska t.ex. kunna hyra ut denna för valfri taxa. Man kan äga flera parkeringsplatser och stora företag kan erbjuda platser på stora områden.
 
 En konsument kan vara privatperson eller ett företag och kan hyra en plats per timme eller per minut. Det ska finnas möjlighet att hyra en plats per månad eller per år.
@@ -31,27 +36,26 @@ Byt tillbaka till Gastons skärmdelning med Powerpointen
 Vi har tre punkter som  är relevanta för vidare utveckling: lösning av buggar, utveckling av de funktioner som redan implementerats, samt ytterligare funktionalitet som vi rekommenderar att lägga till.
 ### 1. Buggar
 Några buggar och förbättringsmöjligheter kvarstår efter den sista iterationen. Det första som bör göras vid vidare utveckling av projektet är att överväga att lägga in en iteration för att åtgärda dessa.
-a Meddelanden om att en bil befinner sig utanför sin parkeringsplats
+* Meddelanden om att en bil befinner sig utanför sin parkeringsplats
 Meddelandena dyker inte upp förrän vid uppdatering av sidan. Mätandet av avståndet från parkeringsplatsen bör förbättras: undersök om det för tillfället mäts från polygonens center istället för dess kanter, samt utvärdera hur långt avståndet är.
-b Taxa för parkeringsplatser.
+* Taxa för parkeringsplatser.
 Taxan som sätts delas just nu mellan alla parkeringsplatser. Utöver detta bör användargränssnittet förbättras så att taxan sätts successivt framåt i tiden med start från timme 00:00.
-c Filtrering av parkeringsplatser
+* Filtrering av parkeringsplatser
 Parkeringsplatser delas för närvarande med alla användare, och bör istället filtreras på ägare.
 
-[6]
 ### 2. Utveckling av funktioner
-a Begränsat antal parkeringsplatser på varje parkeringsutrymme
+* Begränsat antal parkeringsplatser på varje parkeringsutrymme
 Funktionalitet för parkeringsägaren att specificera hur många bilar som får plats att parkera på varje parkeringsutrymme bör implementeras, både på server- och klientsidan. I relation till detta bör det kontrolleras att en bilägare inte kan välja att parkera på ett utrymme som är fullt.
-b Design
+* Design
 Designen av sidan bör utvecklas, både för att göra den mer användarvänlig och potentiellt för att göra en genomgång av designprofilen och göra fler aktiva val angående utseende i samråd med produktägaren, samt för att göra den responsiv och mobilvänlig, eftersom funktionaliteten särskilt i relation till GPS:en i hög grad förutsätter att sidan används från en mobiltelefon.
-c PWA
+* PWA
 I samma anda bör det övervägas att gå hela vägen till att göra applikationens klient helt till en Progressive Web App - en service worker finns redan på plats, och det skulle underlätta för kundens användande av applikationen som vore den en native-app utan att behöva gå hela vägen och anställa dedikerade app-utvecklare.
 ### 3. Ytterligare funktionalitet
-a Mockup för betalningssystem
+* Mockup för betalningssystem
 Det första steget som bör tas aär att utveckla en mockup för hur ett betalningssystem skulle kunna implementeras, som bygger på funktionaliteten som redan finns där, att kunna parkera sin bil på en parkeringsplats.
-b Betalningssystem
+* Betalningssystem
 Nästa steg är att gå hela vägen att implementera betalningssystemet, vilket ställer större krav på säkerhet och integrering med tredjepartsapplikationer som BankID eller Swish.
-c Parkeringsvakter i systemet
+* Parkeringsvakter i systemet
 Lägga till rollen parkeringsvakt i systemet, och ge vakten tillgång till en lista över vilka registreringsnummer på bilar som betalat för att stå parkerade på vissa platser under vilka tider.
 d Prenumerera på parkeringsplats under särskild tid
 Funktionalitet för att kunna automatiskt dra pengar för att parkera sin bil på en plats under en särskild tid. Se ovan angående tredjepartsapplikationer och säkerhet.
