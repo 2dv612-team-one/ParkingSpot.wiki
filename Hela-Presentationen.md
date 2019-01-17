@@ -83,10 +83,10 @@ Den agila utvecklingsprocessen blev till en början ett stresspåslag. Förvirri
 I början fanns, som nämnt, en viss osäkerhet kring hur vi skulle estimera User Stories och Tasks. “Tänk om vi överskattar denna user story?” eller “Tänk om denna task är mycket större än vad vi först trott?”. Det fanns en osäkerhet kring estimeringen av tid och komplexitet som var svår att skaka bort. Vi förstod sakta men säkert att det handlade inte så mycket om våra gissningar var bra eller dåliga, eftersom de antagligen i majoriteten av fallen var ganska dåliga, utan snarare att det handlade om ett helhetstänk där vi snarare kunde uppskatta om den önskade funktionaliteten var görbart för sprinten, vilket vi kom att bli ganska duktiga på.
 
 Sprint 1
-
+![alt text](https://i.imgur.com/C26KdE8.png)
 
 Sprint 4
-
+![alt text](https://i.imgur.com/nFGZtOS.png)
 
 Som man kan se på graferna här, så hade vi lite svårt att estimera tiden den första sprinten. Det var ganska hoppigt, och vi blev klara med alla tasks innan sprinten var klar. Men så småningom blev vi bättre på att estimera tiden, som man kan se i Sprint 4. Även om det såklart är svårt att säga vad dessa grafer innebär, så kan vi i alla fall få ett litet mått på att vi blev bättre på att klarar av de uppgifter som var satta för sprinten, och vi kunde på ett bra sätt uppskatta vad vi hann med. Och det tror vi hade dels med att vi fick ett större helhetstänk och dels att vi fick tidigare sprintar att jämföra med såklart, men generellt ledde det till att underlätta arbetet och framförallt föbättra kommunikationen mot produktägaren.
 ### [11] Fallgropar
