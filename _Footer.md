@@ -1,1 +1,1 @@
-![](https://github.com/2dv612-team-one/ParkingSpot/Client/mockflow_parkingspot_mobile.png)
+![](https://github.com/2dv612-team-one/ParkingSpot/mockflow_parkingspot_mobile.png)
